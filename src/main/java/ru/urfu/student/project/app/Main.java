@@ -12,11 +12,6 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.Scanner;
 
-/*
- * Данные хранятся в файле bodies.json (рядом с программой).
- * При запуске программа читает его, а после каждого добавления или удаления
- * записывает заново, поэтому данные не пропадают после выхода.
- */
 public class Main {
     static final Path FILE = Path.of("bodies.json");
     static Scanner in = new Scanner(System.in);

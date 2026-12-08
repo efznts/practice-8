@@ -47,7 +47,6 @@ public class JsonBodyRepositoryTest {
         first.add(new Car("Лада", 1000, 20, 2));
         first.remove("Камень");
 
-        // "новый запуск": создаём хранилище заново, данные должны вернуться из файла
         BodyStorage second = new BodyStorage(file);
         assertEquals(1, second.size());
         assertEquals("Лада", second.findByName("Лада").getName());

@@ -5,8 +5,6 @@ import ru.urfu.student.project.model.Body;
 import ru.urfu.student.project.model.Car;
 import ru.urfu.student.project.model.Stone;
 
-// Данные тела в том виде, в каком они лежат в JSON-файле.
-// extra - дополнительное значение: пассажиры у машины, радиус у шара, у камня пусто.
 public record BodyData(String type, String name, double mass, double speed, String extra) {
 
     public static BodyData from(Body body) {

@@ -1,6 +1,5 @@
 package ru.urfu.student.project.model;
 
-// Катящийся шар: он ещё и вращается, поэтому E = 0.7 * m * v * v
 public class Ball extends Body {
     private double radius;
 

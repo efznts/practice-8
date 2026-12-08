@@ -10,8 +10,6 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-// Хранит список тел. Если указан файл, то при создании читает из него данные,
-// а после каждого изменения записывает их обратно.
 public class BodyStorage {
     private List<Body> bodies = new ArrayList<>();
     private Path file;   // null - работаем без файла, только в памяти

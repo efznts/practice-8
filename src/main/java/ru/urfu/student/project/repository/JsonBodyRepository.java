@@ -10,11 +10,9 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-// Чтение и запись списка тел в JSON-файл с помощью Jackson
 public class JsonBodyRepository {
     private static final ObjectMapper MAPPER = new ObjectMapper();
 
-    // Читает тела из файла. Если файла ещё нет (первый запуск), возвращает пустой список.
     public static List<Body> load(Path file) throws IOException {
         List<Body> result = new ArrayList<>();
         if (!Files.exists(file) || Files.size(file) == 0) {
@@ -27,7 +25,6 @@ public class JsonBodyRepository {
         return result;
     }
 
-    // Записывает все тела в файл
     public static void save(Path file, List<Body> bodies) throws IOException {
         List<BodyData> items = new ArrayList<>();
         for (Body b : bodies) {

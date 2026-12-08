@@ -11,7 +11,6 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
-// Рабочие сценарии: измерить тела, отсортировать, посчитать по уровням, проверить барьер.
 public class EnergyReport {
 
     public static Measurement measure(Body body) {
@@ -53,10 +52,6 @@ public class EnergyReport {
         }
     }
 
-    // Проверяем каждое тело на барьере.
-    // Непроверяемое исключение EnergyLimitException обрабатываем здесь,
-    // поэтому одно "слишком сильное" тело не останавливает проверку остальных.
-    // Возвращает, сколько тел барьер выдержал.
     public static int checkBarrier(Barrier barrier, Body[] bodies) {
         int stopped = 0;
         for (Body b : bodies) {

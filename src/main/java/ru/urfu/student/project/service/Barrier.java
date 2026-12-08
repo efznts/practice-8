@@ -3,7 +3,6 @@ package ru.urfu.student.project.service;
 import ru.urfu.student.project.exception.EnergyLimitException;
 import ru.urfu.student.project.model.Body;
 
-// Барьер, который может остановить тело, если энергия не больше допустимой
 public class Barrier {
     private double maxEnergy;
 

@@ -1,8 +1,5 @@
 package ru.urfu.student.project.model;
 
-// Абстрактный класс: любое движущееся тело.
-// Создать просто Body нельзя - только его наследников.
-// Body implements Comparable<Body> - тела можно сравнивать по энергии.
 public abstract class Body implements Comparable<Body> {
     private String name;
     private double mass;
@@ -23,20 +20,16 @@ public abstract class Body implements Comparable<Body> {
         this.speed = speed;
     }
 
-    // у каждого наследника своя формула
     public abstract double energy();
 
-    // нужны для сохранения в файл: тип тела и его дополнительное значение
     public abstract String getType();
 
     public abstract String getExtra();
 
-    // уровень энергии этого тела
     public EnergyLevel getLevel() {
         return EnergyLevel.of(energy());
     }
 
-    // сортировка по возрастанию энергии
     @Override
     public int compareTo(Body other) {
         return Double.compare(this.energy(), other.energy());
