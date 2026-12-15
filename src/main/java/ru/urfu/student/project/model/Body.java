@@ -30,7 +30,6 @@ public abstract class Body implements Comparable<Body> {
         return EnergyLevel.of(energy());
     }
 
-    @Override
     public int compareTo(Body other) {
         return Double.compare(this.energy(), other.energy());
     }
@@ -47,7 +46,6 @@ public abstract class Body implements Comparable<Body> {
         return speed;
     }
 
-    @Override
     public String toString() {
         return name + ": масса=" + mass + " кг, скорость=" + speed + " м/с";
     }

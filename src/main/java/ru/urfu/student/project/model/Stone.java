@@ -5,17 +5,14 @@ public class Stone extends Body {
         super(name, mass, speed);
     }
 
-    @Override
     public double energy() {
         return getMass() * getSpeed() * getSpeed() / 2;
     }
 
-    @Override
     public String getType() {
         return "Stone";
     }
 
-    @Override
     public String getExtra() {
         return "";
     }

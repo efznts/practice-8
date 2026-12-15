@@ -11,22 +11,18 @@ public class Ball extends Body {
         this.radius = radius;
     }
 
-    @Override
     public double energy() {
         return 0.7 * getMass() * getSpeed() * getSpeed();
     }
 
-    @Override
     public String toString() {
         return "Шар " + super.toString() + ", радиус=" + radius + " м";
     }
 
-    @Override
     public String getType() {
         return "Ball";
     }
 
-    @Override
     public String getExtra() {
         return String.valueOf(radius);
     }

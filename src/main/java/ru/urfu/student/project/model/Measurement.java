@@ -12,7 +12,6 @@ public record Measurement(String name, double energy, EnergyLevel level)
         }
     }
 
-    @Override
     public int compareTo(Measurement other) {
         return Double.compare(this.energy, other.energy);
     }
